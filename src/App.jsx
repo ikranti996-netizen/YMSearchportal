@@ -595,7 +595,7 @@ export default function App() {
                 voter.ward_no ||
                 voter.wardNumber ||
                 voter.part_no ||
-                7;
+                8;
 
               const cardBanner =
                 voter.card_banner || voter.header_image || bannerUrl2;
@@ -653,7 +653,7 @@ export default function App() {
                     >
                       <div className="header-text" style={{ color: "#0f172a" }}>
                         <span style={{ fontSize: 15, color: "#334155" }}>
-                          Ward 7 ( {ward} )
+                          Ward 8 ( {ward} )
                         </span>
                         <div
                           className="name-en"
